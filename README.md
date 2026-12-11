@@ -1,6 +1,6 @@
 ## Recent contributions to AliceO2
-- [DPL MCP: optional tools over a local database of AliEn per-job data](https://github.com/AliceO2Group/AliceO2/pull/16311)
-- [DPL MCP: add compare_trains and fix the hyperloop per-device metrics](https://github.com/AliceO2Group/AliceO2/pull/16310)
-- [TOF: let the clusterizer process several TFs at once](https://github.com/AliceO2Group/AliceO2/pull/16297)
-- [Common: use function pointers in ConfigurableParam container handlers](https://github.com/AliceO2Group/AliceO2/pull/16292)
-- [DPL: discover AOD metadata with the reader's backend](https://github.com/AliceO2Group/AliceO2/pull/16283)
+- [DPL: add a SlotArena](https://github.com/AliceO2Group/AliceO2/pull/16328)
+- [DPL: run only the dispatch on a worker thread](https://github.com/AliceO2Group/AliceO2/pull/16327)
+- [DPL: lock the relayer where the loop prunes and moves the oldest input](https://github.com/AliceO2Group/AliceO2/pull/16321)
+- [DPL: do not relay past a message of a channel which waits](https://github.com/AliceO2Group/AliceO2/pull/16320)
+- [TPC: give each DPL stream its own entropy decoder](https://github.com/AliceO2Group/AliceO2/pull/16315)
